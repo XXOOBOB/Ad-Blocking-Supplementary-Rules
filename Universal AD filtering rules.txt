@@ -1,7 +1,7 @@
 # Title:Universal AD filtering rules
 # -------------------------------------
 # time date 2027.1.1
-# Total lines: 289
+# Total lines: 297
 # Version: 1.0.3
 ----------------------------------------
 # Google
@@ -273,6 +273,11 @@
 ||*.nintendoswitch.cn^
 ||114.110.97.97^
 ||*.pinduoduo.com^
+||240c:409f::3:0:163^
+||101.35.212.35^
+||2402:4e00:1411:601:0:9984:c4d1:fcf9^
+||*.jomoxc.com^
+||cdn.pinduoduo.com^
 # mi
 ||*.rom.miui.com^
 ||*.ad.xiaomi.com^
@@ -302,6 +307,8 @@
 ||*.get.sogou.com^
 ||wap.sogou.com^
 ||*.sginput.qq.com^
+||data.ab.qq.com^
+||oth.eve.mdt.qq.com^
 # Ali
 ||*.alicdn.com^
 ||dypnsapi.aliyuncs.com^
