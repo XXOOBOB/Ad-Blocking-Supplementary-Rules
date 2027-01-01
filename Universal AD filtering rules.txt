@@ -93,6 +93,7 @@
 ||*.wxlivecdn.com^
 ||mpcdn.qpic.cn^
 ||mpcdn.weixin.qq.com^
+||*.teg.tencent-cloud.net^
 # Counter-war Assistant
 # NetEase Cloud Music
 ||*.look.163.com^
@@ -198,6 +199,7 @@
 ||space.bilibili.com^
 ||*.bugly.qq.com^
 ||*.biliapi.com^
+||dataflow.biliapi.com^
 # Tik Tok
 ||*.douyincdn.com^
 ||*.dailygn.com^
