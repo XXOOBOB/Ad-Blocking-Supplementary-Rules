@@ -1,7 +1,7 @@
 # Title:Universal AD filtering rules
 # -------------------------------------
 # time date 2027.1.1
-# Total lines: 282
+# Total lines: 286
 # Version: 1.0.3
 ----------------------------------------
 # Google
@@ -114,6 +114,11 @@
 ||fp-upload.dun.163.com^
 ||netapm.music.163.com^
 ||y.music.163.com^
+||sdkgen.data.tianwenca.com^
+||clientlogsf.music.163.com^
+||httpdns.music.163.com^
+||clientlogdep.music.163.com^
+||*.nosdn.127.net^
 # Huya Live
 ||*.cdn.huya.com^
 ||liveapi.huya.com^
