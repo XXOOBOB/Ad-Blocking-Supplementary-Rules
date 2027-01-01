@@ -1,7 +1,7 @@
 # Title:Universal AD filtering rules
 # -------------------------------------
 # time date 2027.1.1
-# Total lines: 296
+# Total lines: 299
 # Version: 1.0.3
 ----------------------------------------
 # Google
@@ -87,6 +87,8 @@
 ||hc.tdm.qq.com^
 ||cpc.start.qq.com^
 ||cgservice.start.qq.com^
+||*.tpns.tencent.com^
+||cpc.start.qq.com^
 # weixin
 ||*.wxqcloud.qq.com^
 ||dldir1v6.qq.com^
@@ -94,6 +96,7 @@
 ||mpcdn.qpic.cn^
 ||mpcdn.weixin.qq.com^
 ||*.teg.tencent-cloud.net^
+||*.wxqcloud.qq.com.cn^
 # Counter-war Assistant
 # NetEase Cloud Music
 ||*.look.163.com^
