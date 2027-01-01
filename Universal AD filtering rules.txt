@@ -223,7 +223,6 @@
 ||*.tbcdn.cn^
 ||infinite.m.taobao.com^
 ||*.alipayobjects.com^
-||*.alipayobjects.com^
 ||*.alibabachengdun.net^
 ||*.alibabausercontent.com^
 ||*.template.alibaba.com^
