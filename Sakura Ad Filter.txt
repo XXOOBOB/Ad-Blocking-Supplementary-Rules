@@ -275,13 +275,15 @@
 ||*.pddpic.com^
 ||*.pddugc.com^
 ||*.nintendoswitch.cn^
-||114.110.97.97^
+||114.110.97.*^
 ||*.pinduoduo.com^
-||240c:409f::3:0:163^
-||101.35.212.35^
+||101.35.212.*^
 ||2402:4e00:1411:601:0:9984:c4d1:fcf9^
 ||*.jomoxc.com^
 ||cdn.pinduoduo.com^
+||th.pinduoduo.com^
+||xg.pinduoduo.com^
+||240c:409f::3:0:*^
 # mi
 ||*.rom.miui.com^
 ||*.ad.xiaomi.com^
