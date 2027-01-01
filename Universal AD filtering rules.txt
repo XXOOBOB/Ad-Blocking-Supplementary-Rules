@@ -1,7 +1,7 @@
 # Title:Universal AD filtering rules
 # -------------------------------------
 # time date 2027.1.1
-# Total lines: 286
+# Total lines: 289
 # Version: 1.0.3
 ----------------------------------------
 # Google
@@ -271,6 +271,8 @@
 ||*.pddpic.com^
 ||*.pddugc.com^
 ||*.nintendoswitch.cn^
+||114.110.97.97^
+||*.pinduoduo.com^
 # mi
 ||*.rom.miui.com^
 ||*.ad.xiaomi.com^
@@ -284,6 +286,7 @@
 ||*.mi-img.com^
 ||*.sec.miui.com^
 ||mcc.inf.miui.com^
+||wifiapi.micloud.xiaomi.net^
 # vivo
 ||vcode-od.vivo.com.cn^
 ||wifi.vivo.com.cn^
