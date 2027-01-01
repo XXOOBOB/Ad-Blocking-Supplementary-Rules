@@ -1,7 +1,7 @@
 # Title:Universal AD filtering rules
 # -------------------------------------
 # time date 2027.1.1
-# Total lines: 269
+# Total lines: 270
 # Version: 1.0.3
 ----------------------------------------
 # Google
@@ -187,6 +187,7 @@
 ||*2.hdslb.com^
 ||space.bilibili.com^
 ||*.bugly.qq.com^
+||*.biliapi.com^
 # Tik Tok
 ||*.douyincdn.com^
 ||*.dailygn.com^
@@ -200,6 +201,7 @@
 ||*.cjjd14.com^
 ||*.ndcpp.com^
 ||log.amemv.com^
+||*.zjcdn.com^
 # 58 cities
 # 10086
 ||*.cmcc-cs.cn^
