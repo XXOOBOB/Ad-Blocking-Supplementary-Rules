@@ -1,7 +1,7 @@
 # Title:Universal AD filtering rules
 # -------------------------------------
 # time date 2027.1.1
-# Total lines: 270
+# Total lines: 276
 # Version: 1.0.3
 ----------------------------------------
 # Google
@@ -108,6 +108,12 @@
 ||notify.music.163.com^
 ||interface*.music.163.com^
 ||*.xinqiucc.com^
+||orzonera.yingt.fun^
+||nstool.netease.com^
+||msg.music.163.com^
+||fp-upload.dun.163.com^
+||netapm.music.163.com^
+||y.music.163.com^
 # Huya Live
 ||*.cdn.huya.com^
 ||liveapi.huya.com^
@@ -201,6 +207,7 @@
 ||*.ndcpp.com^
 ||log.amemv.com^
 ||*.zjcdn.com^
+||scc.bytedance.com^
 # 58 cities
 # 10086
 ||*.cmcc-cs.cn^
@@ -267,6 +274,7 @@
 ||*.mi.com^
 ||*.mi-img.com^
 ||*.sec.miui.com^
+||mcc.inf.miui.com^
 # vivo
 ||vcode-od.vivo.com.cn^
 ||wifi.vivo.com.cn^
