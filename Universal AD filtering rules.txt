@@ -1,7 +1,7 @@
 # Title:Universal AD filtering rules
 # -------------------------------------
 # time date 2027.1.1
-# Total lines: 264
+# Total lines: 269
 # Version: 1.0.3
 ----------------------------------------
 # Google
@@ -198,6 +198,8 @@
 ||ndcpp.com^
 ||n*.douyinvod.com^
 ||*.cjjd14.com^
+||*.ndcpp.com^
+||log.amemv.com^
 # 58 cities
 # 10086
 ||*.cmcc-cs.cn^
@@ -264,6 +266,7 @@
 ||account.xiaomi.com^
 ||*.mi.com^
 ||*.mi-img.com^
+||*.sec.miui.com^
 # vivo
 ||vcode-od.vivo.com.cn^
 ||wifi.vivo.com.cn^
@@ -278,6 +281,7 @@
 ||gateway.sogou.com^
 ||*.get.sogou.com^
 ||wap.sogou.com^
+||*.sginput.qq.com^
 # Ali
 ||*.alicdn.com^
 ||dypnsapi.aliyuncs.com^
