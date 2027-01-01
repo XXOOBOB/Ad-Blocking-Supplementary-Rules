@@ -1,8 +1,8 @@
 # Title:Universal AD filtering rules
 # -------------------------------------
-# time date 2026.9.23
-# Total lines: 263
-# Version: 1.0.2
+# time date 2027.1.1
+# Total lines: 264
+# Version: 1.0.3
 ----------------------------------------
 # Google
 ||accounts.google.com^
@@ -101,12 +101,13 @@
 ||a*.music.126.net^
 ||xycdn.com^
 ||ye.dun.163yun.com^
-||ac.dun.163.com^
+||*.dun.163.com^
 ||crash.163.com^
 ||*.reg.163.com^
 ||*.yunxinfw.com^
 ||notify.music.163.com^
 ||interface*.music.163.com^
+||*.xinqiucc.com^
 # Huya Live
 ||*.cdn.huya.com^
 ||liveapi.huya.com^
@@ -185,6 +186,7 @@
 ||*1.hdslb.com^
 ||*2.hdslb.com^
 ||space.bilibili.com^
+||*.bugly.qq.com^
 # Tik Tok
 ||*.douyincdn.com^
 ||*.dailygn.com^
